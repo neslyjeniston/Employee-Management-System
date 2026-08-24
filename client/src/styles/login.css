@@ -1,0 +1,358 @@
+.login-page {
+  align-items: stretch;
+  background:
+    linear-gradient(135deg, rgba(37, 99, 235, 0.08), rgba(15, 159, 110, 0.06)),
+    var(--bg);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(360px, 42vw);
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.login-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 44px clamp(24px, 6vw, 88px);
+}
+
+.login-brand {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+  left: clamp(24px, 6vw, 88px);
+  position: absolute;
+  top: 34px;
+}
+
+.login-logo {
+  align-items: center;
+  background: var(--primary);
+  border-radius: 8px;
+  color: #ffffff;
+  display: inline-flex;
+  font-weight: 900;
+  height: 42px;
+  justify-content: center;
+  width: 42px;
+}
+
+.login-brand strong,
+.login-brand span {
+  display: block;
+}
+
+.login-brand strong {
+  font-size: 17px;
+}
+
+.login-brand span {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.login-card {
+  animation: fadeIn 0.35s ease both;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  max-width: 520px;
+  padding: clamp(24px, 4vw, 42px);
+  width: 100%;
+}
+
+.login-copy {
+  margin-bottom: 28px;
+}
+
+.login-copy > span {
+  color: var(--primary);
+  display: inline-flex;
+  font-size: 13px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.login-copy h1 {
+  color: var(--text);
+  font-size: 36px;
+  line-height: 1.15;
+  margin: 0 0 10px;
+}
+
+.login-copy p {
+  color: var(--muted);
+  margin: 0;
+}
+
+.login-form {
+  display: grid;
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.login-form label {
+  color: var(--muted-strong);
+  display: grid;
+  font-size: 14px;
+  font-weight: 800;
+  gap: 8px;
+}
+
+.login-form input {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  min-height: 48px;
+  padding: 0 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  width: 100%;
+}
+
+.login-form select,
+.login-form textarea {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  min-height: 48px;
+  padding: 12px 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  width: 100%;
+}
+
+.login-form textarea {
+  min-height: 92px;
+  resize: vertical;
+}
+
+.login-form input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+  outline: none;
+}
+
+.login-submit {
+  min-height: 48px;
+  width: 100%;
+}
+
+.login-footer {
+  color: var(--muted);
+  font-size: 14px;
+  margin: -2px 0 0;
+  text-align: center;
+}
+
+.login-footer a {
+  color: var(--primary);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.login-footer a:hover {
+  text-decoration: underline;
+}
+
+.register-card {
+  max-width: 620px;
+}
+
+.register-form {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.register-form .form-wide {
+  grid-column: 1 / -1;
+}
+
+.register-form .login-submit,
+.register-form .login-footer {
+  grid-column: 1 / -1;
+}
+
+.login-visual {
+  align-items: center;
+  background:
+    linear-gradient(145deg, rgba(15, 23, 42, 0.88), rgba(37, 99, 235, 0.82)),
+    url('../assets/hero.png') center / 220px auto no-repeat;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 48px;
+  position: relative;
+}
+
+.login-visual::before {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 8px;
+  content: '';
+  height: 70%;
+  position: absolute;
+  width: min(420px, 72%);
+}
+
+.visual-topline,
+.visual-chart,
+.visual-list {
+  position: relative;
+  width: min(340px, 88%);
+  z-index: 1;
+}
+
+.visual-topline {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(3, 1fr);
+  margin-bottom: 24px;
+}
+
+.visual-topline span {
+  background: rgba(255, 255, 255, 0.78);
+  border-radius: 8px;
+  height: 72px;
+}
+
+.visual-chart {
+  align-items: end;
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(4, 1fr);
+  height: 190px;
+  margin-bottom: 22px;
+  padding: 22px;
+}
+
+.visual-chart span {
+  animation: chartPulse 1.8s ease-in-out infinite alternate;
+  background: #ffffff;
+  border-radius: 8px 8px 4px 4px;
+}
+
+.visual-chart span:nth-child(1) {
+  height: 46%;
+}
+
+.visual-chart span:nth-child(2) {
+  height: 70%;
+}
+
+.visual-chart span:nth-child(3) {
+  height: 56%;
+}
+
+.visual-chart span:nth-child(4) {
+  height: 84%;
+}
+
+.visual-list {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 8px;
+  display: grid;
+  gap: 12px;
+  padding: 18px;
+}
+
+.visual-list div {
+  align-items: center;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 34px 1fr;
+}
+
+.visual-list span,
+.visual-list strong {
+  background: rgba(255, 255, 255, 0.82);
+  border-radius: 999px;
+  display: block;
+  height: 34px;
+}
+
+.visual-list strong {
+  border-radius: 6px;
+  height: 14px;
+}
+
+.not-found-page {
+  align-items: center;
+  background: var(--bg);
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 24px;
+  text-align: center;
+}
+
+.not-found-page section {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  max-width: 520px;
+  padding: 42px;
+}
+
+.not-found-page span {
+  color: var(--primary);
+  font-weight: 900;
+}
+
+.not-found-page h1 {
+  margin: 8px 0 12px;
+}
+
+.not-found-page p {
+  color: var(--muted);
+  margin: 0 0 24px;
+}
+
+@keyframes chartPulse {
+  to {
+    opacity: 0.72;
+    transform: translateY(-6px);
+  }
+}
+
+@media (max-width: 900px) {
+  .login-page {
+    grid-template-columns: 1fr;
+  }
+
+  .login-visual {
+    display: none;
+  }
+
+  .login-brand {
+    position: static;
+    margin-bottom: 48px;
+  }
+}
+
+@media (max-width: 560px) {
+  .login-panel {
+    padding: 26px 16px;
+  }
+
+  .login-brand {
+    margin-bottom: 32px;
+  }
+
+  .login-card {
+    padding: 22px;
+  }
+
+  .login-copy h1 {
+    font-size: 30px;
+  }
+
+  .register-form {
+    grid-template-columns: 1fr;
+  }
+}

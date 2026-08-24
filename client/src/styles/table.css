@@ -1,0 +1,178 @@
+.table-shell {
+  overflow-x: auto;
+  width: 100%;
+}
+
+.employee-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  min-width: 860px;
+  width: 100%;
+}
+
+.employee-table th {
+  background: var(--surface-soft);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 900;
+  padding: 14px;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.employee-table th:first-child {
+  border-radius: 8px 0 0 8px;
+}
+
+.employee-table th:last-child {
+  border-radius: 0 8px 8px 0;
+}
+
+.employee-table td {
+  border-bottom: 1px solid var(--border);
+  color: var(--muted-strong);
+  padding: 16px 14px;
+  vertical-align: middle;
+}
+
+.employee-table tr {
+  transition: background 0.2s ease;
+}
+
+.employee-table tbody tr:hover {
+  background: #f8fbff;
+}
+
+.employee-cell {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+  min-width: 220px;
+}
+
+.employee-cell strong,
+.employee-cell span {
+  display: block;
+}
+
+.employee-cell strong {
+  color: var(--text);
+}
+
+.employee-cell div > span {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.employee-avatar {
+  align-items: center;
+  background: var(--primary-soft);
+  border-radius: 8px;
+  color: var(--primary);
+  display: inline-flex;
+  font-size: 13px;
+  font-weight: 900;
+  height: 40px;
+  justify-content: center;
+  width: 40px;
+}
+
+.department-pill {
+  background: #eef6ff;
+  border: 1px solid #d7e8ff;
+  border-radius: 999px;
+  color: #1554b7;
+  display: inline-flex;
+  font-size: 13px;
+  font-weight: 800;
+  max-width: 180px;
+  overflow: hidden;
+  padding: 5px 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.actions-column {
+  text-align: right;
+}
+
+.table-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.employee-table.compact {
+  min-width: 620px;
+}
+
+.table-empty {
+  min-height: 220px;
+}
+
+@media (max-width: 720px) {
+  .table-shell {
+    overflow: visible;
+  }
+
+  .employee-table,
+  .employee-table thead,
+  .employee-table tbody,
+  .employee-table th,
+  .employee-table td,
+  .employee-table tr {
+    display: block;
+    min-width: 0;
+    width: 100%;
+  }
+
+  .employee-table thead {
+    display: none;
+  }
+
+  .employee-table tr {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin-bottom: 12px;
+    padding: 12px;
+  }
+
+  .employee-table td {
+    align-items: center;
+    border: 0;
+    display: flex;
+    gap: 14px;
+    justify-content: space-between;
+    padding: 10px 0;
+    text-align: right;
+  }
+
+  .employee-table td::before {
+    color: var(--muted);
+    content: attr(data-label);
+    font-size: 12px;
+    font-weight: 900;
+    text-align: left;
+    text-transform: uppercase;
+  }
+
+  .employee-table td:first-child {
+    align-items: flex-start;
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .employee-table td:first-child::before {
+    display: none;
+  }
+
+  .employee-cell {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .table-actions {
+    justify-content: flex-end;
+  }
+}
